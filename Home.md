@@ -1,2 +1,2 @@
 Welcome to the Mn-Games wiki!
-[Website ](foundationincnorep.com/mn-games)
+[Website ](foundationincnorep.wixsite.com/mn-games)
